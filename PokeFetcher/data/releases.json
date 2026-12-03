@@ -51137,5 +51137,516 @@
         "sprite": null
       }
     ]
+  },
+  {
+    "category": "shiny",
+    "date": "2026-12-22",
+    "note": "Shiny Rolycoly will be released at the start of Winter Holiday 2026.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2026#December_22nd",
+    "entries": [
+      {
+        "name": "Rolycoly",
+        "types": [
+          "Rock"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Rolycoly_shiny.png"
+      },
+      {
+        "name": "Carkol",
+        "types": [
+          "Rock",
+          "Fire"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Carkol_shiny.png"
+      },
+      {
+        "name": "Coalossal",
+        "types": [
+          "Rock",
+          "Fire"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Coalossal_shiny.png"
+      }
+    ]
+  },
+  {
+    "category": "pokemon",
+    "date": "2027-02-19",
+    "note": "Type: Null, Shiny Comfey and Shiny Poipole will be released at the start of Pokémon GO Tour: Alola - Kaohsiung.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2027#February_19th",
+    "entries": [
+      {
+        "name": "Type: Null",
+        "types": [
+          "Normal"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Normal"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Fighting"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Flying"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Poison"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Ground"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Rock"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Bug"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Ghost"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Steel"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Fire"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Water"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Grass"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Electric"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Psychic"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Ice"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Dragon"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Dark"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Fairy"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      }
+    ]
+  },
+  {
+    "category": "shiny",
+    "date": "2027-02-19",
+    "note": "Type: Null, Shiny Comfey and Shiny Poipole will be released at the start of Pokémon GO Tour: Alola - Kaohsiung.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2027#February_19th",
+    "entries": [
+      {
+        "name": "Comfey",
+        "types": [
+          "Fairy"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Comfey_shiny.png"
+      },
+      {
+        "name": "Type: Null",
+        "types": [
+          "Normal"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Normal"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Fighting"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Flying"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Poison"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Ground"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Rock"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Bug"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Ghost"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Steel"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Fire"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Water"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Grass"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Electric"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Psychic"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Ice"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Dragon"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Dark"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Silvally",
+        "types": [
+          "Fairy"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      },
+      {
+        "name": "Poipole",
+        "types": [
+          "Poison"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Poipole_shiny.png"
+      },
+      {
+        "name": "Naganadel",
+        "types": [
+          "Poison",
+          "Dragon"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Naganadel_shiny.png"
+      }
+    ]
   }
 ]
