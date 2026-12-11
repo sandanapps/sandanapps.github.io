@@ -51139,6 +51139,38 @@
     ]
   },
   {
+    "category": "pokemon",
+    "date": "2026-12-11",
+    "note": "Red Core and Blue Core Minior were released.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2026#December_11th",
+    "entries": [
+      {
+        "name": "Minior",
+        "types": [
+          "Rock",
+          "Flying"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": "data/sprites/Minior_red_core.png"
+      },
+      {
+        "name": "Minior",
+        "types": [
+          "Rock",
+          "Flying"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": "data/sprites/Minior_blue_core.png"
+      }
+    ]
+  },
+  {
     "category": "shiny",
     "date": "2026-12-22",
     "note": "Shiny Rolycoly will be released at the start of Winter Holiday 2026.",
