@@ -51245,6 +51245,46 @@
   },
   {
     "category": "pokemon",
+    "date": "2027-01-09",
+    "note": "Mega Froslass was released at the start of Froslass Super Mega Raid Day.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2027#January_9th",
+    "entries": [
+      {
+        "name": "Froslass",
+        "types": [
+          "Ice",
+          "Ghost"
+        ],
+        "costume": null,
+        "form": "mega",
+        "shadow": false,
+        "isShiny": false,
+        "sprite": null
+      }
+    ]
+  },
+  {
+    "category": "shiny",
+    "date": "2027-01-09",
+    "note": "Mega Froslass was released at the start of Froslass Super Mega Raid Day.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2027#January_9th",
+    "entries": [
+      {
+        "name": "Froslass",
+        "types": [
+          "Ice",
+          "Ghost"
+        ],
+        "costume": null,
+        "form": "mega",
+        "shadow": false,
+        "isShiny": true,
+        "sprite": null
+      }
+    ]
+  },
+  {
+    "category": "pokemon",
     "date": "2027-02-19",
     "note": "Type: Null, Shiny Comfey and Shiny Poipole will be released at the start of Pokémon GO Tour: Alola - Kaohsiung.",
     "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2027#February_19th",
