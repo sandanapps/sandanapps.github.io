@@ -51285,6 +51285,80 @@
   },
   {
     "category": "pokemon",
+    "date": "2027-01-19",
+    "note": "Wishiwashi and Shiny Tatsugiri will be released at the start of Gone Fishing.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2027#January_19th",
+    "entries": [
+      {
+        "name": "Wishiwashi",
+        "types": [
+          "Water"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": "data/sprites/Wishiwashi.png"
+      },
+      {
+        "name": "Wishiwashi",
+        "types": [
+          "Water"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": "data/sprites/Wishiwashi_school.png"
+      }
+    ]
+  },
+  {
+    "category": "shiny",
+    "date": "2027-01-19",
+    "note": "Wishiwashi and Shiny Tatsugiri will be released at the start of Gone Fishing.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2027#January_19th",
+    "entries": [
+      {
+        "name": "Tatsugiri",
+        "types": [
+          "Dragon",
+          "Water"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Tatsugiri_shiny.png"
+      },
+      {
+        "name": "Tatsugiri",
+        "types": [
+          "Dragon",
+          "Water"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Tatsugiri_droopy_shiny.png"
+      },
+      {
+        "name": "Tatsugiri",
+        "types": [
+          "Dragon",
+          "Water"
+        ],
+        "costume": null,
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Tatsugiri_stretchy_shiny.png"
+      }
+    ]
+  },
+  {
+    "category": "pokemon",
     "date": "2027-02-19",
     "note": "Type: Null, Shiny Comfey and Shiny Poipole will be released at the start of Pokémon GO Tour: Alola - Kaohsiung.",
     "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2027#February_19th",
