@@ -49327,7 +49327,7 @@
   {
     "category": "events",
     "date": "2026-07-04",
-    "note": "10th anniversary coin Gimmighoul was released at the start of 10th Anniversary Party.",
+    "note": "Gimmighoul holding a 10th anniversary coin was released at the start of 10th Anniversary Party.",
     "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date#July_4th%2C_2026",
     "entries": [
       {
@@ -49787,7 +49787,7 @@
   {
     "category": "events",
     "date": "2026-08-25",
-    "note": "Cosmog-themed spacesuit and World Championships 2026 Pikachu were released at the start of PokémonXP & 2026 Pokémon World Championships.",
+    "note": "Pikachu wearing a Cosmog-themed spacesuit and World Championships 2026 Pikachu were released at the start of PokémonXP & 2026 Pokémon World Championships.",
     "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date#August_25th%2C_2026",
     "entries": [
       {
@@ -50069,7 +50069,7 @@
   {
     "category": "events",
     "date": "2026-09-16",
-    "note": "Friede's goggles Charmander was released at the start of Pokémon Horizons: The Series Celebration Event 2026.",
+    "note": "Charmander wearing Friede's goggles was released at the start of Pokémon Horizons: The Series Celebration Event 2026.",
     "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date#September_16th%2C_2026",
     "entries": [
       {
@@ -50131,7 +50131,7 @@
   {
     "category": "events",
     "date": "2026-09-18",
-    "note": "Orange hanbok Pikachu was released at the start of Pikachu's Autumn Excursion 2026.",
+    "note": "Pikachu wearing an orange hanbok was released at the start of Pikachu's Autumn Excursion 2026.",
     "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date#September_18th%2C_2026",
     "entries": [
       {
@@ -50646,7 +50646,7 @@
   {
     "category": "events",
     "date": "2026-10-27",
-    "note": "Hat and capelet Pikachu, Top hat Zubat and Bow Sinistea were released at the start of Halloween 2026 Part I.",
+    "note": "Pikachu wearing a hat and capelet, Zubat wearing a top hat and Sinistea wearing a bow were released at the start of Halloween 2026 Part I.",
     "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date#October_27th%2C_2026",
     "entries": [
       {
@@ -50910,7 +50910,7 @@
   {
     "category": "events",
     "date": "2026-11-06",
-    "note": "Modern jacket Machamp was released at the start of Pokémon GO Wild Area 2026: Sendai • Tohoku.",
+    "note": "Machamp wearing a modern jacket was released at the start of Pokémon GO Wild Area 2026: Sendai • Tohoku.",
     "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date#November_6th%2C_2026",
     "entries": [
       {
@@ -51167,6 +51167,86 @@
         "shadow": false,
         "isShiny": false,
         "sprite": "data/sprites/Minior_blue_core.png"
+      }
+    ]
+  },
+  {
+    "category": "events",
+    "date": "2026-12-22",
+    "note": "Tangela wearing holiday attire and Paldean Wooper wearing holiday attire were released at the start of Winter Holiday 2026.",
+    "sourceUrl": "https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date#December_22nd%2C_2026",
+    "entries": [
+      {
+        "name": "Tangela",
+        "costume": "holiday",
+        "types": [],
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": "data/sprites/Tangela_holiday.png"
+      },
+      {
+        "name": "Wooper",
+        "costume": "holiday",
+        "types": [],
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": "data/sprites/Wooper_paldean_holiday.png"
+      },
+      {
+        "name": "Tangrowth",
+        "costume": "holiday",
+        "types": [],
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": "data/sprites/Tangrowth_holiday.png"
+      },
+      {
+        "name": "Clodsire",
+        "costume": "holiday",
+        "types": [],
+        "form": null,
+        "shadow": false,
+        "isShiny": false,
+        "sprite": "data/sprites/Clodsire_holiday.png"
+      },
+      {
+        "name": "Tangela",
+        "costume": "holiday",
+        "types": [],
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Tangela_holiday_shiny.png"
+      },
+      {
+        "name": "Wooper",
+        "costume": "holiday",
+        "types": [],
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Wooper_paldean_holiday_shiny.png"
+      },
+      {
+        "name": "Tangrowth",
+        "costume": "holiday",
+        "types": [],
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Tangrowth_holiday_shiny.png"
+      },
+      {
+        "name": "Clodsire",
+        "costume": "holiday",
+        "types": [],
+        "form": null,
+        "shadow": false,
+        "isShiny": true,
+        "sprite": "data/sprites/Clodsire_holiday_shiny.png"
       }
     ]
   },
